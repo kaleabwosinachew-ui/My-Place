@@ -1,0 +1,813 @@
+/* ==============================
+   ADDIS CITY GUIDE
+   HTML + CSS only — no JavaScript
+   ============================== */
+
+/* 1. Basic reset and shared settings */
+:root {
+  --ink: #20251f;
+  --muted: #777b70;
+  --cream: #f5f3ec;
+  --orange: #d87543;
+  --green: #354b3d;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth; /* Smooth movement when clicking navigation links */
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.section-wrap {
+  width: min(1160px, 88%);
+  margin-inline: auto;
+}
+
+em {
+  font-family: var(--serif);
+  font-weight: 600;
+}
+
+/* 2. Header and navigation */
+.site-header {
+  height: 82px;
+  padding: 0 6%;
+  display: flex; /* Places logo and navigation next to each other */
+  align-items: center;
+  justify-content: space-between;
+  background: var(--cream);
+  position: sticky; /* Keeps navigation visible while scrolling */
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid rgba(32, 37, 31, .08);
+}
+
+.logo {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.logo span {
+  color: var(--orange);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  font-size: .82rem;
+  font-weight: 600;
+}
+
+.navigation a:not(.nav-cta) {
+  transition: color .25s ease;
+}
+
+.navigation a:not(.nav-cta):hover {
+  color: var(--orange);
+}
+
+.nav-cta {
+  background: var(--green);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 3px;
+  transition: background .25s ease, transform .25s ease;
+}
+
+.nav-cta:hover {
+  background: var(--orange);
+  transform: translateY(-2px);
+}
+
+.nav-cta span {
+  margin-left: 8px;
+}
+
+/* CSS-only menu control for smaller screens */
+.menu-toggle,
+.menu-button {
+  display: none;
+}
+
+/* 3. Hero section */
+.hero {
+  min-height: 690px;
+  height: calc(100vh - 82px);
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  background: #26382f;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(13, 25, 19, .83) 0%, rgba(13, 25, 19, .46) 55%, rgba(13, 25, 19, .08) 100%),
+    url("images/city.jpg") center 48% / cover;
+  transform: scale(1.02);
+  animation: heroReveal 1.2s ease both;
+}
+
+@keyframes heroReveal {
+  from { transform: scale(1.09); opacity: .65; }
+  to { transform: scale(1.02); opacity: 1; }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(780px, 82%);
+  margin-left: 10%;
+  padding-bottom: 35px;
+}
+
+.eyebrow,
+.section-kicker {
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .19em;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e8d9c8;
+  margin-bottom: 27px;
+}
+
+.eyebrow-line {
+  width: 34px;
+  height: 1px;
+  background: var(--orange);
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(3.5rem, 7.5vw, 7rem);
+  line-height: .99;
+  letter-spacing: -.045em;
+  margin-bottom: 26px;
+}
+
+.hero h1 em {
+  color: #e6b28e;
+}
+
+.hero-description {
+  max-width: 470px;
+  color: rgba(255,255,255,.82);
+  font-size: 1rem;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 34px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 15px 20px;
+  font-size: .78rem;
+  font-weight: 700;
+  transition: transform .25s ease, background .25s ease;
+}
+
+.button:hover {
+  transform: translateY(-4px);
+}
+
+.button-light {
+  color: var(--ink);
+  background: var(--cream);
+}
+
+.button-light:hover {
+  background: #e6b28e;
+}
+
+.text-link {
+  font-size: .78rem;
+  font-weight: 600;
+  color: white;
+}
+
+.text-link span {
+  margin-left: 8px;
+  color: #e6b28e;
+}
+
+.hero-bottom {
+  position: absolute;
+  z-index: 1;
+  bottom: 25px;
+  left: 6%;
+  right: 6%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255,255,255,.75);
+  font-size: .62rem;
+  letter-spacing: .13em;
+}
+
+/* 4. Intro section */
+.intro {
+  padding-top: 120px;
+  padding-bottom: 105px;
+}
+
+.section-kicker {
+  color: var(--orange);
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 9%;
+  align-items: end;
+  margin-top: 28px;
+}
+
+.intro h2,
+.section-heading h2,
+.food-heading h2,
+.faq-grid h2 {
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 5vw, 4.6rem);
+  line-height: 1.08;
+  letter-spacing: -.04em;
+}
+
+.intro h2 em,
+.section-heading h2 em,
+.food-heading h2 em,
+.faq-grid h2 em {
+  color: var(--orange);
+}
+
+.intro-copy p {
+  color: var(--muted);
+  max-width: 430px;
+  font-size: .94rem;
+}
+
+.underlined-link {
+  display: inline-block;
+  margin-top: 25px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--orange);
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.underlined-link span {
+  margin-left: 12px;
+  color: var(--orange);
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #dcd9cf;
+  margin-top: 80px;
+  padding-top: 25px;
+}
+
+.stats-row div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stats-row strong {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+}
+
+.stats-row span {
+  color: var(--muted);
+  font-size: .75rem;
+}
+
+/* 5. Destination cards */
+.places-section {
+  padding: 100px 0 115px;
+  background: #eae8df;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 48px;
+}
+
+.section-heading h2 {
+  margin-top: 25px;
+}
+
+.section-heading > p {
+  width: 260px;
+  color: var(--muted);
+  font-size: .88rem;
+  margin-bottom: 8px;
+}
+
+.places-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.place-card {
+  position: relative;
+  background: var(--cream);
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.place-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(30, 40, 30, .12);
+}
+
+.place-large {
+  margin-top: 45px;
+}
+
+.place-photo {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  transition: transform .6s ease;
+}
+
+.place-card:hover .place-photo {
+  transform: scale(1.045);
+}
+
+.photo-mountain {
+  background-image: url("images/Entot.jpg");
+}
+
+.photo-museum {
+  background-image: url("images/Muzium.jpg");
+}
+
+.photo-market {
+  background-image: url("images/Merkato.jpg");
+}
+
+.card-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: var(--cream);
+  padding: 7px 10px;
+  font-size: .68rem;
+  font-weight: 700;
+}
+
+.place-info {
+  padding: 24px 24px 27px;
+}
+
+.place-type,
+.food-card span {
+  color: var(--orange);
+  font-size: .61rem;
+  letter-spacing: .14em;
+  font-weight: 700;
+}
+
+.place-info h3,
+.food-card h3 {
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  margin: 7px 0;
+}
+
+.place-info p,
+.food-card p {
+  color: var(--muted);
+  font-size: .82rem;
+  min-height: 50px;
+}
+
+.place-info a {
+  display: inline-block;
+  margin-top: 17px;
+  font-size: .72rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--orange);
+  padding-bottom: 5px;
+}
+
+/* 6. Culture split section */
+.culture-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 600px;
+  background: var(--green);
+  color: white;
+}
+
+.culture-image {
+  background:
+    linear-gradient(rgba(20,30,23,.12), rgba(20,30,23,.12)),
+    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85") center / cover;
+  min-height: 520px;
+}
+
+.culture-content {
+  align-self: center;
+  max-width: 530px;
+  padding: 85px 12%;
+}
+
+.culture-content .section-kicker {
+  color: #e6b28e;
+}
+
+.culture-small {
+  margin-top: 55px;
+  color: #c7cfc6;
+  font-size: .62rem;
+  letter-spacing: .15em;
+  font-weight: 700;
+}
+
+.culture-content h2 {
+  font-family: var(--serif);
+  font-size: clamp(3.2rem, 5vw, 5rem);
+  line-height: 1;
+  margin: 18px 0 25px;
+}
+
+.culture-content h2 em {
+  color: #e6b28e;
+}
+
+.culture-content > p:not(.culture-small) {
+  color: #d3d9d2;
+  max-width: 390px;
+  font-size: .88rem;
+}
+
+.button-dark {
+  margin-top: 30px;
+  background: #e6b28e;
+  color: var(--ink);
+}
+
+.button-dark:hover {
+  background: var(--cream);
+}
+
+/* 7. Food cards */
+.food-section {
+  padding-top: 115px;
+  padding-bottom: 125px;
+}
+
+.food-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin: 25px 0 48px;
+}
+
+.food-heading p {
+  max-width: 300px;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.food-card {
+  border-top: 1px solid #dcd9cf;
+  padding-top: 15px;
+}
+
+.food-photo {
+  height: 220px;
+  background-position: center;
+  background-size: cover;
+  margin-bottom: 22px;
+  transition: filter .3s ease;
+}
+
+.food-card:hover .food-photo {
+  filter: saturate(1.2);
+}
+
+.food-injera {
+  background-image: url("images/injera.jpg");
+}
+
+.food-coffee {
+  background-image: url("images/coffee.jpg");
+}
+
+.food-beyaynetu {
+  background-image: url("images/beyaynetu.jpg");
+}
+
+.food-card h3 {
+  margin-top: 8px;
+}
+
+.food-card p {
+  min-height: 0;
+  max-width: 330px;
+}
+
+/* 8. Final call-to-action */
+.visit-section {
+  min-height: 530px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1800&q=85") center 50% / cover;
+}
+
+.visit-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(22, 37, 28, .76);
+}
+
+.visit-content {
+  position: relative;
+  width: min(650px, 85%);
+  padding: 75px 0;
+}
+
+.visit-content .section-kicker {
+  color: #e6b28e;
+}
+
+.visit-content h2 {
+  font-family: var(--serif);
+  font-size: clamp(3rem, 6vw, 5.4rem);
+  line-height: 1.03;
+  margin: 22px 0;
+}
+
+.visit-content h2 em {
+  color: #e6b28e;
+}
+
+.visit-content p {
+  color: rgba(255,255,255,.8);
+  max-width: 450px;
+  margin: 0 auto;
+  font-size: .9rem;
+}
+
+.visit-content .button {
+  margin-top: 30px;
+}
+
+/* 9. FAQ — native HTML details/summary gives interaction without JS */
+.faq-section {
+  padding-top: 110px;
+  padding-bottom: 115px;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 10%;
+  margin-top: 30px;
+}
+
+.faq-list details {
+  border-bottom: 1px solid #d7d4ca;
+  padding: 20px 0;
+}
+
+.faq-list summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 700;
+  font-size: .9rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: "+";
+  color: var(--orange);
+  font-size: 1.3rem;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.faq-list details[open] summary::after {
+  content: "−";
+  transform: rotate(180deg);
+}
+
+.faq-list details p {
+  color: var(--muted);
+  font-size: .83rem;
+  max-width: 600px;
+  padding: 15px 25px 2px 0;
+}
+
+/* 10. Footer */
+.footer {
+  background: #202a23;
+  color: white;
+  padding: 42px 6% 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-footer {
+  width: fit-content;
+}
+
+.footer p {
+  text-align: center;
+  color: #c3c9c1;
+  font-size: .78rem;
+}
+
+.back-top {
+  justify-self: end;
+  font-size: .68rem;
+  letter-spacing: .12em;
+  font-weight: 700;
+}
+
+.footer small {
+  grid-column: 1 / -1;
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 20px;
+  margin-top: 18px;
+  color: #aeb6ad;
+  font-size: .6rem;
+  letter-spacing: .12em;
+}
+
+/* 11. Tablet and mobile responsive layout */
+@media (max-width: 850px) {
+  .navigation { gap: 18px; }
+  .places-grid { grid-template-columns: 1fr 1fr; }
+  .place-large { margin-top: 0; }
+  .culture-content { padding: 65px 9%; }
+  .food-photo { height: 180px; }
+}
+
+@media (max-width: 650px) {
+  .site-header { height: 70px; }
+  .menu-button {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 10px;
+  }
+  .menu-button span {
+    width: 24px;
+    height: 2px;
+    background: var(--ink);
+    transition: transform .2s ease;
+  }
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: var(--cream);
+    padding: 25px 6% 30px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    border-top: 1px solid #e2dfd5;
+  }
+  .menu-toggle:checked ~ .navigation { display: flex; }
+  .menu-toggle:checked + .menu-button span:first-child { transform: translateY(7px) rotate(45deg); }
+  .menu-toggle:checked + .menu-button span:nth-child(2) { opacity: 0; }
+  .menu-toggle:checked + .menu-button span:last-child { transform: translateY(-7px) rotate(-45deg); }
+
+  .hero { min-height: 650px; height: calc(100svh - 70px); }
+  .hero-content { margin-left: 7%; width: 86%; }
+  .hero h1 { font-size: clamp(3.2rem, 15vw, 5.2rem); }
+  .hero-description { font-size: .9rem; }
+  .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .hero-bottom { left: 7%; right: 7%; font-size: .53rem; }
+  .scroll-note { display: none; }
+
+  .intro { padding-top: 80px; padding-bottom: 75px; }
+  .intro-grid, .faq-grid { grid-template-columns: 1fr; gap: 25px; }
+  .stats-row { margin-top: 50px; }
+  .stats-row strong { font-size: 1.4rem; }
+  .stats-row span { font-size: .65rem; }
+
+  .places-section { padding: 80px 0; }
+  .section-heading, .food-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .section-heading > p, .food-heading p { width: auto; max-width: 380px; }
+  .places-grid, .food-grid { grid-template-columns: 1fr; gap: 25px; }
+  .place-photo { height: 235px; }
+  .place-large { margin-top: 0; }
+
+  .culture-section { grid-template-columns: 1fr; }
+  .culture-image { min-height: 330px; }
+  .culture-content { padding: 65px 7%; }
+  .culture-small { margin-top: 35px; }
+
+  .food-section { padding-top: 80px; padding-bottom: 85px; }
+  .food-photo { height: 230px; }
+
+  .visit-section { min-height: 480px; }
+  .faq-section { padding-top: 80px; padding-bottom: 85px; }
+
+  .footer { grid-template-columns: 1fr 1fr; }
+  .footer p { text-align: right; }
+  .back-top { grid-column: 1 / -1; justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* 12. Added history, lifestyle and image gallery sections */
+.history-section, .lifestyle-section { padding-top: 105px; padding-bottom: 105px; }
+.history-grid, .lifestyle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; align-items: center; margin-top: 28px; }
+.history-grid h2, .lifestyle-copy h2, .gallery-heading h2 { font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 4.6rem); line-height: 1.08; letter-spacing: -.04em; }
+.history-grid h2 em, .lifestyle-copy h2 em, .gallery-heading h2 em { color: var(--orange); }
+.history-copy p, .lifestyle-copy p { color: var(--muted); font-size: .94rem; margin-bottom: 16px; }
+.lifestyle-copy { max-width: 510px; }
+.lifestyle-photo { min-height: 390px; background: linear-gradient(rgba(20,30,23,.08), rgba(20,30,23,.08)), url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85") center / cover; }
+.gallery-section { padding: 100px 0 110px; background: #eae8df; }
+.gallery-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin: 25px 0 42px; }
+.gallery-heading p { max-width: 330px; color: var(--muted); font-size: .88rem; }
+.gallery-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; }
+.gallery-item { min-width: 0; overflow: hidden; background: var(--cream); }
+.gallery-item img { width: 100%; height: 260px; object-fit: cover; transition: transform .45s ease; }
+.gallery-item:hover img { transform: scale(1.045); }
+.gallery-item figcaption { padding: 13px 16px; font-size: .78rem; font-weight: 700; }
+@media (max-width: 850px) { .history-grid, .lifestyle-grid { gap: 35px; } .gallery-grid { grid-template-columns: 1fr 1fr; } .gallery-item-wide { grid-column: 1 / -1; } }
+@media (max-width: 650px) { .history-section, .lifestyle-section { padding-top: 80px; padding-bottom: 80px; } .history-grid, .lifestyle-grid { grid-template-columns: 1fr; gap: 25px; } .lifestyle-photo { min-height: 280px; } .gallery-section { padding: 80px 0; } .gallery-heading { align-items: flex-start; flex-direction: column; gap: 15px; } .gallery-grid { grid-template-columns: 1fr; gap: 18px; } .gallery-item-wide { grid-column: auto; } .gallery-item img { height: 230px; } }
+
+/* Full student name branding */
+.logo { font-size: 1.05rem; letter-spacing: .07em; }
