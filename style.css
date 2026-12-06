@@ -385,6 +385,18 @@ em {
   background-image: url("images/Muzium.jpg");
 }
 
+.photo-united {
+  background-image: url("images/United.jpg");
+}
+
+.photo-unity {
+  background-image: url("images/Unity.jpg");
+}
+
+.photo-cb {
+  background-image: url("images/Cb.jpg");
+}
+
 .photo-market {
   background-image: url("images/Merkato.jpg");
 }
@@ -792,7 +804,7 @@ em {
 .history-grid h2 em, .lifestyle-copy h2 em, .gallery-heading h2 em { color: var(--orange); }
 .history-copy p, .lifestyle-copy p { color: var(--muted); font-size: .94rem; margin-bottom: 16px; }
 .lifestyle-copy { max-width: 510px; }
-.lifestyle-photo { min-height: 390px; background: linear-gradient(rgba(10,25,60,.08), rgba(10,25,60,.08)), url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85") center / cover; }
+.lifestyle-photo { min-height: 390px; background: linear-gradient(rgba(10,25,60,.08), rgba(10,25,60,.08)), url("images/go.jpg") center / cover; }
 .gallery-section { padding: 100px 0 110px; background: #eae8df; }
 .gallery-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin: 25px 0 42px; }
 .gallery-heading p { max-width: 330px; color: var(--muted); font-size: .88rem; }
