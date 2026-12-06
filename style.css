@@ -1,15 +1,10 @@
-/* ==============================
-   ADDIS CITY GUIDE
-   HTML + CSS only — no JavaScript
-   ============================== */
 
-/* 1. Basic reset and shared settings */
 :root {
-  --ink: #20251f;
-  --muted: #777b70;
+  --ink: #14213a;
+  --muted: #6b7789;
   --cream: #f5f3ec;
-  --orange: #d87543;
-  --green: #354b3d;
+  --orange: #5fd08f;
+  --green: #1f4f99;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
@@ -52,7 +47,7 @@ em {
   font-weight: 600;
 }
 
-/* 2. Header and navigation */
+
 .site-header {
   height: 82px;
   padding: 0 6%;
@@ -63,7 +58,7 @@ em {
   position: sticky; /* Keeps navigation visible while scrolling */
   top: 0;
   z-index: 20;
-  border-bottom: 1px solid rgba(32, 37, 31, .08);
+  border-bottom: 1px solid rgba(20, 33, 58, .08);
 }
 
 .logo {
@@ -115,7 +110,7 @@ em {
   display: none;
 }
 
-/* 3. Hero section */
+
 .hero {
   min-height: 690px;
   height: calc(100vh - 82px);
@@ -125,14 +120,14 @@ em {
   align-items: center;
   overflow: hidden;
   color: white;
-  background: #26382f;
+  background: #17335f;
 }
 
 .hero-image {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(13, 25, 19, .83) 0%, rgba(13, 25, 19, .46) 55%, rgba(13, 25, 19, .08) 100%),
+    linear-gradient(90deg, rgba(8, 20, 48, .83) 0%, rgba(8, 20, 48, .46) 55%, rgba(8, 20, 48, .08) 100%),
     url("images/city.jpg") center 48% / cover;
   transform: scale(1.02);
   animation: heroReveal 1.2s ease both;
@@ -162,7 +157,7 @@ em {
   display: flex;
   align-items: center;
   gap: 12px;
-  color: #e8d9c8;
+  color: #d4f3df;
   margin-bottom: 27px;
 }
 
@@ -181,7 +176,7 @@ em {
 }
 
 .hero h1 em {
-  color: #e6b28e;
+  color: #b5ecc9;
 }
 
 .hero-description {
@@ -218,7 +213,7 @@ em {
 }
 
 .button-light:hover {
-  background: #e6b28e;
+  background: #b5ecc9;
 }
 
 .text-link {
@@ -229,7 +224,7 @@ em {
 
 .text-link span {
   margin-left: 8px;
-  color: #e6b28e;
+  color: #b5ecc9;
 }
 
 .hero-bottom {
@@ -364,7 +359,7 @@ em {
 
 .place-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 18px 35px rgba(30, 40, 30, .12);
+  box-shadow: 0 18px 35px rgba(20, 45, 95, .14);
 }
 
 .place-large {
@@ -450,7 +445,7 @@ em {
 
 .culture-image {
   background:
-    linear-gradient(rgba(20,30,23,.12), rgba(20,30,23,.12)),
+    linear-gradient(rgba(10,25,60,.12), rgba(10,25,60,.12)),
     url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85") center / cover;
   min-height: 520px;
 }
@@ -462,12 +457,12 @@ em {
 }
 
 .culture-content .section-kicker {
-  color: #e6b28e;
+  color: #b5ecc9;
 }
 
 .culture-small {
   margin-top: 55px;
-  color: #c7cfc6;
+  color: #c4d3ea;
   font-size: .62rem;
   letter-spacing: .15em;
   font-weight: 700;
@@ -481,18 +476,18 @@ em {
 }
 
 .culture-content h2 em {
-  color: #e6b28e;
+  color: #b5ecc9;
 }
 
 .culture-content > p:not(.culture-small) {
-  color: #d3d9d2;
+  color: #d0dcf0;
   max-width: 390px;
   font-size: .88rem;
 }
 
 .button-dark {
   margin-top: 30px;
-  background: #e6b28e;
+  background: #b5ecc9;
   color: var(--ink);
 }
 
@@ -564,7 +559,7 @@ em {
   max-width: 330px;
 }
 
-/* 8. Final call-to-action */
+
 .visit-section {
   min-height: 530px;
   display: grid;
@@ -578,7 +573,7 @@ em {
 .visit-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(22, 37, 28, .76);
+  background: rgba(14, 38, 88, .76);
 }
 
 .visit-content {
@@ -588,7 +583,7 @@ em {
 }
 
 .visit-content .section-kicker {
-  color: #e6b28e;
+  color: #b5ecc9;
 }
 
 .visit-content h2 {
@@ -599,7 +594,7 @@ em {
 }
 
 .visit-content h2 em {
-  color: #e6b28e;
+  color: #b5ecc9;
 }
 
 .visit-content p {
@@ -613,7 +608,7 @@ em {
   margin-top: 30px;
 }
 
-/* 9. FAQ — native HTML details/summary gives interaction without JS */
+
 .faq-section {
   padding-top: 110px;
   padding-bottom: 115px;
@@ -665,9 +660,9 @@ em {
   padding: 15px 25px 2px 0;
 }
 
-/* 10. Footer */
+
 .footer {
-  background: #202a23;
+  background: #0e1f3d;
   color: white;
   padding: 42px 6% 25px;
   display: grid;
@@ -682,7 +677,7 @@ em {
 
 .footer p {
   text-align: center;
-  color: #c3c9c1;
+  color: #c4d3ea;
   font-size: .78rem;
 }
 
@@ -698,12 +693,12 @@ em {
   border-top: 1px solid rgba(255,255,255,.15);
   padding-top: 20px;
   margin-top: 18px;
-  color: #aeb6ad;
+  color: #9fb4d6;
   font-size: .6rem;
   letter-spacing: .12em;
 }
 
-/* 11. Tablet and mobile responsive layout */
+
 @media (max-width: 850px) {
   .navigation { gap: 18px; }
   .places-grid { grid-template-columns: 1fr 1fr; }
@@ -790,14 +785,14 @@ em {
   }
 }
 
-/* 12. Added history, lifestyle and image gallery sections */
+
 .history-section, .lifestyle-section { padding-top: 105px; padding-bottom: 105px; }
 .history-grid, .lifestyle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; align-items: center; margin-top: 28px; }
 .history-grid h2, .lifestyle-copy h2, .gallery-heading h2 { font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 4.6rem); line-height: 1.08; letter-spacing: -.04em; }
 .history-grid h2 em, .lifestyle-copy h2 em, .gallery-heading h2 em { color: var(--orange); }
 .history-copy p, .lifestyle-copy p { color: var(--muted); font-size: .94rem; margin-bottom: 16px; }
 .lifestyle-copy { max-width: 510px; }
-.lifestyle-photo { min-height: 390px; background: linear-gradient(rgba(20,30,23,.08), rgba(20,30,23,.08)), url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85") center / cover; }
+.lifestyle-photo { min-height: 390px; background: linear-gradient(rgba(10,25,60,.08), rgba(10,25,60,.08)), url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85") center / cover; }
 .gallery-section { padding: 100px 0 110px; background: #eae8df; }
 .gallery-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin: 25px 0 42px; }
 .gallery-heading p { max-width: 330px; color: var(--muted); font-size: .88rem; }
@@ -811,3 +806,158 @@ em {
 
 /* Full student name branding */
 .logo { font-size: 1.05rem; letter-spacing: .07em; }
+
+
+
+/* Light-green selection + custom scrollbar */
+::selection { background: var(--orange); color: var(--ink); }
+html { scrollbar-color: var(--green) var(--cream); }
+
+/* Logo dot pulses like a little heartbeat */
+.logo span {
+  display: inline-block;
+  animation: dotPulse 2.4s ease-in-out infinite;
+}
+@keyframes dotPulse {
+  0%, 100% { transform: scale(1); text-shadow: 0 0 0 rgba(95, 208, 143, 0); }
+  50% { transform: scale(1.5); text-shadow: 0 0 14px rgba(95, 208, 143, .9); }
+}
+
+/* Nav links: underline that grows from the centre */
+.navigation a:not(.nav-cta) { position: relative; }
+.navigation a:not(.nav-cta)::after {
+  content: "";
+  position: absolute;
+  left: 50%; right: 50%;
+  bottom: -6px;
+  height: 2px;
+  background: var(--orange);
+  transition: left .3s ease, right .3s ease;
+}
+.navigation a:not(.nav-cta):hover::after { left: 0; right: 0; }
+
+/* CTA gets a soft glow */
+.nav-cta:hover { box-shadow: 0 8px 22px rgba(95, 208, 143, .45); color: var(--ink); }
+
+/* Hero: shimmering blue-to-green headline accent */
+.hero h1 em {
+  background: linear-gradient(100deg, #b5ecc9 0%, #5fd08f 35%, #8ec5ff 70%, #b5ecc9 100%);
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+@keyframes shimmer { to { background-position: 250% center; } }
+
+/* Hero entrance: staggered rise */
+.hero-content > * { animation: riseIn .9s cubic-bezier(.2,.7,.2,1) both; }
+.hero-content > :nth-child(2) { animation-delay: .12s; }
+.hero-content > :nth-child(3) { animation-delay: .24s; }
+.hero-content > :nth-child(4) { animation-delay: .36s; }
+@keyframes riseIn { from { opacity: 0; transform: translateY(34px); } to { opacity: 1; transform: none; } }
+
+/* Scroll hint bounces */
+.scroll-note { animation: nudge 1.8s ease-in-out infinite; }
+@keyframes nudge { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+
+/* Arrows slide on hover */
+.button span, .text-link span, .underlined-link span, .nav-cta span {
+  display: inline-block;
+  transition: transform .25s ease;
+}
+.button:hover span, .text-link:hover span, .underlined-link:hover span, .nav-cta:hover span {
+  transform: translate(4px, -3px);
+}
+.button-light:hover, .button-dark:hover { box-shadow: 0 12px 28px rgba(95, 208, 143, .4); }
+
+/* Stats: gradient numbers */
+.stats-row strong {
+  background: linear-gradient(120deg, var(--green), var(--orange));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Place cards: green accent line that sweeps in, number badge flips colour */
+.place-card::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  height: 4px; width: 0;
+  background: linear-gradient(90deg, var(--green), var(--orange));
+  transition: width .5s ease;
+}
+.place-card:hover::after { width: 100%; }
+.place-card:hover .card-number { background: var(--orange); color: var(--ink); }
+.card-number { transition: background .3s ease, color .3s ease; }
+
+/* Food cards: top border becomes a colour sweep */
+.food-card { position: relative; transition: transform .3s ease; }
+.food-card::before {
+  content: "";
+  position: absolute;
+  top: -1px; left: 0;
+  height: 2px; width: 0;
+  background: var(--orange);
+  transition: width .5s ease;
+}
+.food-card:hover { transform: translateY(-6px); }
+.food-card:hover::before { width: 100%; }
+
+/* Culture section: soft blue dotted texture on the text side */
+.culture-content {
+  position: relative;
+  background-image: radial-gradient(rgba(181, 236, 201, .12) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* Gallery captions get a green tick */
+.gallery-item figcaption::before {
+  content: "●";
+  color: var(--orange);
+  margin-right: 8px;
+  font-size: .6rem;
+  vertical-align: middle;
+}
+
+/* FAQ: row highlights and the + spins */
+.faq-list details { transition: background .3s ease, padding .3s ease; }
+.faq-list details:hover { background: rgba(95, 208, 143, .09); padding-left: 14px; }
+.faq-list details[open] { border-bottom-color: var(--orange); }
+.faq-list summary::after { transition: transform .35s ease; }
+
+/* Footer: back-to-top lifts */
+.back-top { transition: color .25s ease, transform .25s ease; }
+.back-top:hover { color: var(--orange); transform: translateY(-4px); }
+
+/* Scroll-driven extras (Chrome / Edge / Safari 26+; ignored elsewhere) */
+@supports (animation-timeline: scroll()) {
+  /* Thin reading-progress bar under the header */
+  .site-header::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: -1px;
+    height: 3px; width: 100%;
+    background: linear-gradient(90deg, var(--green), var(--orange));
+    transform-origin: left;
+    transform: scaleX(0);
+    animation: progress linear both;
+    animation-timeline: scroll(root);
+  }
+  @keyframes progress { to { transform: scaleX(1); } }
+
+  /* Sections fade up as they enter the screen */
+  .section-heading, .intro-grid, .stats-row, .history-grid, .lifestyle-grid,
+  .food-heading, .gallery-heading, .faq-grid, .place-card, .food-card, .gallery-item {
+    animation: revealUp linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+  @keyframes revealUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 em, .logo span, .scroll-note, .hero-content > * { animation: none; }
+}
