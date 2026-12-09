@@ -24,14 +24,15 @@
 
     <nav class="navigation">
       <a href="#home">Home</a>
-      <a href="#discover">Discover</a>
       <a href="#history">History</a>
       <a href="#places">Places</a>
+      <a href="#more-places">More places</a>
+      <a href="#video">Video</a>
       <a href="#culture">Culture</a>
       <a href="#lifestyle">Lifestyle</a>
       <a href="#food">Food</a>
       <a href="#gallery">Gallery</a>
-      <a class="nav-cta" href="#visit">Plan a visit <span>↗</span></a>
+      <a class="nav-cta" href="#plan">Plan a visit <span>&rarr;</span></a>
     </nav>
   </header>
 
@@ -79,6 +80,53 @@
       </div>
     </section>
 
+
+    <!-- Video: plays directly in the browser with the HTML <video> element (chapter 2: HTML Multimedia) -->
+    <section class="video-section" id="video">
+      <div class="section-wrap">
+        <header class="section-heading video-heading">
+          <div>
+            <p class="section-kicker">WATCH &middot; ADDIS ABABA</p>
+            <h2>See the whole city,<br><em>before you arrive.</em></h2>
+          </div>
+          <p>Press play to see Addis Ababa from above and from the street.</p>
+        </header>
+
+        <div class="video-grid">
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls preload="none" poster="images/city.jpg" playsinline>
+                <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Addis_Ababa_from_the_air_-_Ethiopia_-_2018_7_30.webm" type="video/webm">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <figcaption>
+              <strong>Addis Ababa from the air</strong>
+              <span>An aerial look at the whole city spreading across the highlands.</span>
+              <a href="https://commons.wikimedia.org/wiki/File:Addis_Ababa_from_the_air_-_Ethiopia_-_2018_7_30.webm" target="_blank" rel="noopener">Video credit: Wikimedia Commons &nearr;</a>
+            </figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls preload="none" poster="images/Merkato.jpg" playsinline>
+                <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Rollerblading_Around_Addis_Ababa,_Ethiopia.webm" type="video/webm">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <figcaption>
+              <strong>Around the city streets</strong>
+              <span>A street-level journey through Addis Ababa. Video by Zeeb Kelev (CC BY 3.0).</span>
+              <a href="https://commons.wikimedia.org/wiki/File:Rollerblading_Around_Addis_Ababa,_Ethiopia.webm" target="_blank" rel="noopener">Video credit: Wikimedia Commons &nearr;</a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <ul class="seen-list" aria-label="What you will see">
+          <li>Aerial views</li><li>City streets</li><li>Highland skyline</li><li>Everyday life</li>
+        </ul>
+      </div>
+    </section>
 
     <!-- History section -->
     <section class="history-section section-wrap" id="history">
@@ -174,6 +222,117 @@
       </div>
     </section>
 
+    <!-- More places to visit -->
+    <section class="more-section" id="more-places">
+      <div class="section-wrap">
+        <header class="section-heading">
+          <div>
+            <p class="section-kicker">IF YOU ARE IN ADDIS ABABA</p>
+            <h2>Eight more areas<br><em>to visit.</em></h2>
+          </div>
+          <p>Beyond the first six places, these areas show different sides of the city: faith, history, craft, caf&eacute; life and modern Addis.</p>
+        </header>
+        <div class="more-grid">
+          <article class="more-card">
+            <span class="more-num">07</span>
+            <p class="place-type">CENTRAL SQUARE</p>
+            <h3>Meskel Square</h3>
+            <p>The city&rsquo;s great open square, used for concerts, parades and the yearly Meskel celebration.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>City centre</dd></div>
+              <div><dt>Best for</dt><dd>Festivals, people-watching</dd></div>
+              <div><dt>Time</dt><dd>30&ndash;45 min</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Meskel+Square+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">08</span>
+            <p class="place-type">SACRED &middot; ARCHITECTURE</p>
+            <h3>Holy Trinity Cathedral</h3>
+            <p>A grand Orthodox cathedral with rich carvings, stained glass and peaceful gardens.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Near the Parliament</dd></div>
+              <div><dt>Best for</dt><dd>Architecture, quiet time</dd></div>
+              <div><dt>Time</dt><dd>1 hour</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Holy+Trinity+Cathedral+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">09</span>
+            <p class="place-type">HISTORY &middot; LANDMARK</p>
+            <h3>St. George Cathedral</h3>
+            <p>An eight-sided cathedral built after the victory at Adwa, with a small museum beside it.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Piassa</dd></div>
+              <div><dt>Best for</dt><dd>History, photography</dd></div>
+              <div><dt>Time</dt><dd>45 min</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=St+George+Cathedral+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">10</span>
+            <p class="place-type">MUSEUM &middot; CULTURE</p>
+            <h3>Ethnological Museum</h3>
+            <p>Explore the cultures of Ethiopia&rsquo;s peoples inside a former imperial palace on the university grounds.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Sidist Kilo</dd></div>
+              <div><dt>Best for</dt><dd>Culture, crafts, history</dd></div>
+              <div><dt>Time</dt><dd>1&ndash;2 hours</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Ethnological+Museum+Addis+Ababa+University" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">11</span>
+            <p class="place-type">MEMORY &middot; HISTORY</p>
+            <h3>Red Terror Martyrs&rsquo; Memorial Museum</h3>
+            <p>A serious but important place that remembers the people who lost their lives in a painful period of modern history.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Near Meskel Square</dd></div>
+              <div><dt>Best for</dt><dd>Learning, reflection</dd></div>
+              <div><dt>Time</dt><dd>1 hour</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Red+Terror+Martyrs+Memorial+Museum+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">12</span>
+            <p class="place-type">CRAFTS &middot; SHOPPING</p>
+            <h3>Shiro Meda</h3>
+            <p>A market known for traditional hand-woven cotton shawls, scarves and clothing.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Towards Entoto</dd></div>
+              <div><dt>Best for</dt><dd>Souvenirs, textiles</dd></div>
+              <div><dt>Time</dt><dd>1 hour</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Shiro+Meda+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">13</span>
+            <p class="place-type">OLD TOWN &middot; CAF&Eacute;S</p>
+            <h3>Piassa</h3>
+            <p>One of the oldest districts of the city, with historic buildings, cafés, bakeries and jewellery shops.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Arada</dd></div>
+              <div><dt>Best for</dt><dd>Walking, caf&eacute;s</dd></div>
+              <div><dt>Time</dt><dd>2 hours</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Piassa+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+          <article class="more-card">
+            <span class="more-num">14</span>
+            <p class="place-type">MODERN &middot; NIGHTLIFE</p>
+            <h3>Bole</h3>
+            <p>A modern district of restaurants, cafés, hotels and shops, close to the international airport.</p>
+            <dl class="facts">
+              <div><dt>Area</dt><dd>Bole sub-city</dd></div>
+              <div><dt>Best for</dt><dd>Dining, evenings</dd></div>
+              <div><dt>Time</dt><dd>Half a day</dd></div>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Bole+Addis+Ababa" target="_blank" rel="noopener">Open on map &nearr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Culture feature -->
     <section class="culture-section" id="culture">
       <div class="culture-image"></div>
@@ -264,6 +423,83 @@
       </div>
     </section>
 
+    <!-- Plan your visit: ordered list, aside, definition list, table, form (chapter 2) -->
+    <section class="plan-section" id="plan">
+      <div class="section-wrap">
+        <header class="section-heading">
+          <div>
+            <p class="section-kicker">PLAN YOUR VISIT</p>
+            <h2>One day in Addis,<br><em>step by step.</em></h2>
+          </div>
+          <p>A simple route that mixes views, history, food and caf&eacute; life.</p>
+        </header>
+
+        <div class="plan-grid">
+          <article class="plan-card">
+            <h3>A one-day route</h3>
+            <ol class="route">
+              <li><strong>Morning</strong> &ndash; Fresh air and city views at Entoto Hills.</li>
+              <li><strong>Late morning</strong> &ndash; Explore Ethiopia&rsquo;s history at the National Museum.</li>
+              <li><strong>Lunch</strong> &ndash; Share injera or a beyaynetu platter near Meskel Square.</li>
+              <li><strong>Afternoon</strong> &ndash; Visit Holy Trinity Cathedral, then walk through Piassa and see St. George Cathedral.</li>
+              <li><strong>Evening</strong> &ndash; Enjoy a coffee ceremony, then dinner in Bole.</li>
+            </ol>
+          </article>
+
+          <aside class="plan-card tips">
+            <h3>Words to try</h3>
+            <dl class="phrases">
+              <dt>Selam</dt><dd>Hello</dd>
+              <dt>Ameseginalehu</dt><dd>Thank you</dd>
+              <dt>Betam konjo</dt><dd>Very beautiful</dd>
+              <dt>Buna</dt><dd>Coffee</dd>
+              <dt>Ishi</dt><dd>OK / alright</dd>
+            </dl>
+            <p class="tip-note">&#9658; Addis Ababa sits at about 2,300 m, so bring a light jacket for the evenings.</p>
+          </aside>
+        </div>
+
+        <div class="table-wrap">
+          <table class="visit-table">
+            <caption>Places at a glance</caption>
+            <thead>
+              <tr><th scope="col">Place</th><th scope="col">Type</th><th scope="col">Best for</th><th scope="col">Time needed</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Entoto Hills</th><td>Nature</td><td>Views, fresh air</td><td>2&ndash;3 hours</td></tr>
+              <tr><th scope="row">National Museum</th><td>History</td><td>Ethiopia&rsquo;s story</td><td>1&ndash;2 hours</td></tr>
+              <tr><th scope="row">Mercato</th><td>Market</td><td>Local life</td><td>1&ndash;2 hours</td></tr>
+              <tr><th scope="row">Meskel Square</th><td>Landmark</td><td>Festivals</td><td>30&ndash;45 min</td></tr>
+              <tr><th scope="row">Holy Trinity Cathedral</th><td>Sacred site</td><td>Architecture</td><td>1 hour</td></tr>
+              <tr><th scope="row">Piassa</th><td>Old town</td><td>Walking, caf&eacute;s</td><td>2 hours</td></tr>
+              <tr><th scope="row">Bole</th><td>Modern district</td><td>Dining, evenings</td><td>Half a day</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td colspan="4">Times are only a guide &mdash; stay longer where you are enjoying yourself.</td></tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="tips-grid">
+          <article class="tip-card">
+            <span class="tip-icon">&#9728;</span>
+            <h3>Best time to visit</h3>
+            <p>The sunny dry season (roughly October to May) is the most comfortable for sightseeing. The main rains fall from June to September.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-icon">&#9658;</span>
+            <h3>Getting around</h3>
+            <p>Use the light rail, minibus taxis or regular taxis. Distances are big, so plan one or two areas per day.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-icon">&#9829;</span>
+            <h3>Be respectful</h3>
+            <p>Dress modestly in churches, and always ask before taking a photo of someone. A smile and a &ldquo;Selam&rdquo; go a long way.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Visit callout -->
     <section class="visit-section" id="visit">
       <div class="visit-overlay"></div>
@@ -302,7 +538,7 @@
     <a class="logo logo-footer" href="#home">KALEAB WOSINACHEW<span>.</span></a>
     <p>Created by Kaleab Wosinachew · Ethiopia</p>
     <a href="#home" class="back-top">BACK TO TOP ↑</a>
-    <small>© 2026 KALEAB WOSINACHEW · STUDENT HTML & CSS PROJECT</small>
+    <small>&copy; 2026 KALEAB WOSINACHEW · STUDENT HTML & CSS PROJECT</small>
   </footer>
 </body>
 </html>
